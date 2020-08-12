@@ -25,6 +25,8 @@ Here is a screen shot after running the command: "OffsetHours .\DisneyWorldMark2
 
 Because of the wild card "DisneyWorldMark2*.jpg, Joe's photographs are not affected by adding 8.23 hours. If the goal had been to align Joe's photographs to the earlier time of Mark's, then the parameter would have been -8.23 hours to offset to an earlier time.
 
+> **NOTE:** Since the original writing of this wiki, I have written another program called DeltaDateTaken which will calculate the exact difference in Date Taken between two image files which will supply you with the offset in hours needed by OffsetHours: [Welcome to the DeltaDateTaken wiki!](https://github.com/wtblock/DeltaDateTaken/wiki)
+
 Actually none of the original photographs are affected because the changes are made to duplicates in a subfolder called "Corrected":
 
 ![The corrected sub-folder after running OffsetHours](http://www.wtblock.org/images/save/SortByDateTakenAfter.jpg)
