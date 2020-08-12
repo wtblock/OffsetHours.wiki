@@ -6,7 +6,7 @@ Photograph viewing applications like Microsoft Photos organize your photographs 
 ## Usage
 Executing OffsetHours without any parameters will provide some quick help on the usage of the application:
 
-![Usage information for OffsetHours application](http://www.wtblock.org/images/save/OffsetHours.jpg)
+![Usage information for OffsetHours application](http://www.wtblock.org/images/save/OffsetHoursUsage.jpg)
 
 ## Example
 The following screen shot represents a test folder where two family members took roughly the same photographs at very different times of the day except for the fact they were together at the time. 
